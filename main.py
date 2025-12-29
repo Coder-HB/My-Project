@@ -1,13 +1,11 @@
 from dotenv import load_dotenv
 import os
 import gradio as gr
-from gradio.themes.builder_app import chatbot
 
 from langchain_core.messages import HumanMessage, AIMessage
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langchain_google_genai import ChatGoogleGenerativeAI
-from requests_toolbelt import user_agent
 
 load_dotenv()
 gemini_key = os.getenv("GEMINI_API_KEY")
